@@ -1,5 +1,3 @@
-# Personal Contributions
-
 **Name:** Melike Mete  
 **Student ID:** [2609131013]  
 **GitHub Username:** [melikemetee]
